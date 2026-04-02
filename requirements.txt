@@ -1,0 +1,8 @@
+# Core — bắt buộc
+networkx>=3.0
+
+# Optional — OWL 2 DL layer (MockKG fallback nếu không cài)
+owlready2>=0.46
+
+# Optional — export / visualization
+jinja2>=3.0
